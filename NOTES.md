@@ -1,9 +1,5 @@
-# Notes
+# Meeting 1 · CI exit ticket
 
-Name: Danylo Sakovskyi
-Date: 2026-12-16
+Danylo Sakovskyi · 2026-12-16
 
-## What I could explain at the exam
-
-- The Python job installs pytest from requirements.txt because the Bash demo ran its script directly. A pip cache reuses downloads, while each runner still needs an installation.
-- A five-minute job limit bounds a hung dependency download or test. It leaves ample time for this three-test suite.
+The Bash example runs a script directly. The Python job first installs pytest from `requirements.txt` so the runner can discover and execute the three tests. A pip cache reuses package downloads, but each fresh runner still needs the installation step.
